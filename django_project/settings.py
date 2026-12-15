@@ -24,9 +24,9 @@ BASE_DIR = Path(__file__).resolve().parent.parent
 SECRET_KEY = 'django-insecure-t3g4!p*l2=^fus&@%kltsit%7@!_=n$4r+ay4fx2^rf&vt_stm'
 
 # SECURITY WARNING: don't run with debug turned on in production!
-DEBUG = True
+DEBUG = False
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['localhost', 'web-production-1f86f7f1.up.railway.app']
 
 
 # Application definition
