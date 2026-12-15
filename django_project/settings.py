@@ -144,3 +144,5 @@ STATICFILES_STORAGE = "whitenoise.storage.CompressedManifestStaticFilesStorage"
 STATICFILES_DIRS = [
     os.path.join(BASE_DIR, 'blog/static'),
 ]
+
+CSRF_TRUSTED_ORIGINS = ['http://*','https://web-production-1f86f7f1.up.railway.app']  
