@@ -91,7 +91,7 @@ WSGI_APPLICATION = 'django_project.wsgi.application'
 
 # Using PostgreSQL database with dj_database_url and environment variable for DATABASE_URL
 DATABASES = {
-    'default': dj_database_url.config(default=os.getenv('DATABASE_URL'))
+    'default': dj_database_url.config(default=os.environ.get('DATABASE_URL'))
 }
 
 # Password validation
