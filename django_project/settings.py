@@ -89,8 +89,6 @@ WSGI_APPLICATION = 'django_project.wsgi.application'
 #     }
 # }
 
-print("DATABASE_URL:", os.getenv('DATABASE_URL'))  # Debugging line to check the DATABASE_URL value
-
 # Using PostgreSQL database with dj_database_url and environment variable for DATABASE_URL
 DATABASES = {
     'default': dj_database_url.config(default=os.getenv('DATABASE_URL'))
